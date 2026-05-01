@@ -1,0 +1,64 @@
+
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* src/App.css */
+
+.app-background {
+  background: linear-gradient(-45deg, #b6b3e2, #cc2f9d, #23c955, #e78dc3);
+  background-size: 300% 300%;
+  animation: gradientAnimation 10s ease infinite;
+}
+
+@keyframes gradientAnimation {
+  0% {
+    background-position: 0% 50%;
+  }
+  50% {
+    background-position: 100% 50%;
+  }
+  100% {
+    background-position: 0% 50%;
+  }
+}
+
+.floating-images img {
+  position: absolute;
+  width: 60px;
+  opacity: 0.4;
+  animation: float linear infinite;
+}
+
+.floating-images img:nth-child(1) {
+  top: 10%;
+  left: -100px;
+  animation-duration: 25s;
+  animation-delay: 0s;
+}
+
+.floating-images img:nth-child(2) {
+  top: 50%;
+  left: -150px;
+  animation-duration: 30s;
+  animation-delay: 3s;
+}
+
+.floating-images img:nth-child(3) {
+  top: 80%;
+  left: -200px;
+  animation-duration: 20s;
+  animation-delay: 6s;
+}
+
+@keyframes float {
+  0% {
+    transform: translateX(0) rotate(0deg);
+    opacity: 0.3;
+  }
+  100% {
+    transform: translateX(120vw) rotate(360deg);
+    opacity: 0.8;
+  }
+}
